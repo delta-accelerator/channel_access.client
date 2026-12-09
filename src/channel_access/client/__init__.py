@@ -307,7 +307,7 @@ class PV(object):
         Returns:
             * ``None`` if ``block == False``.
             * ``True`` if ``block == True``.
-            * If ``block > 0.0`` wether the connection is etablished.
+            * If ``block > 0.0`` wether the connection is established.
         """
         self._pv.create_channel()
 
