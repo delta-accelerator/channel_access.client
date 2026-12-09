@@ -8,7 +8,7 @@
 
 import os
 import sys
-from pkg_resources import get_distribution
+from importlib.metadata import version
 
 
 
@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.abspath('../src'))
 # -- Project information -----------------------------------------------------
 
 project = 'channel_access.client'
-release = get_distribution(project).version
+release = version(project)
 version = '.'.join(release.split('.')[:2])
 
 # -- General configuration ---------------------------------------------------
